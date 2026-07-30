@@ -14,7 +14,7 @@
 ---
 <div align="center">
 ##  Play the game right now!
-📺 **Live Link:** [Click here to watch](https://chess-by-suborno.netlify.app/)
+📺 **Live Link:** [Click here to play](https://chess-by-suborno.netlify.app/)
 </div>
 
 ## 📸 Screenshots
