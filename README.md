@@ -13,7 +13,7 @@
 
 ---
 <div align="center">
-##  Play the game right now!
+ Play the game right now!
 📺 Live Link: https://chess-by-suborno.netlify.app
 </div>
 
